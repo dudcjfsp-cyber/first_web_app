@@ -1,0 +1,10 @@
+﻿node_modules/
+.env
+.env.local
+.env.*.local
+coverage/
+playwright-report/
+test-results/
+.vite/
+dist/
+SENSITIVE_VALUES_PRIVATE.txt
